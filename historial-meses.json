@@ -1,4 +1,94 @@
 {
+    "2026-12":  {
+                    "clientesSac":  60,
+                    "repartos":  17,
+                    "cierreFinal":  false,
+                    "empresas":  {
+                                     "elebes":  {
+                                                    "rechazadas":  0,
+                                                    "ef":  100,
+                                                    "nombre":  "Elebes S.A.",
+                                                    "boletas":  50
+                                                },
+                                     "lagopuelo":  {
+                                                       "rechazadas":  0,
+                                                       "ef":  100,
+                                                       "nombre":  "Lago Puelo S.A.",
+                                                       "boletas":  42
+                                                   }
+                                 },
+                    "plataRech":  0,
+                    "boletasSac":  92,
+                    "entregadas":  209,
+                    "ranking":  [
+                                    {
+                                        "nombre":  "Claudio Garcia",
+                                        "repartos":  2,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Emiliano Juan Amarilla",
+                                        "repartos":  1,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Mariano Sosa",
+                                        "repartos":  1,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Juan Escoto",
+                                        "repartos":  2,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Leonardo Santa Cruz",
+                                        "repartos":  2,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Marcos Sanchez",
+                                        "repartos":  1,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Simon Olivera",
+                                        "repartos":  1,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Miguel Angel Pallini",
+                                        "repartos":  1,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Diego Zacarias",
+                                        "repartos":  1,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Hernan Rivero",
+                                        "repartos":  1,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Nahuel Montoya",
+                                        "repartos":  2,
+                                        "ef":  100
+                                    },
+                                    {
+                                        "nombre":  "Walter Janiuk",
+                                        "repartos":  2,
+                                        "ef":  100
+                                    }
+                                ],
+                    "boletas":  209,
+                    "clientesEnt":  60,
+                    "boletasRech":  0,
+                    "fleteros":  12,
+                    "actualizado":  "2026-12-01",
+                    "efGeneral":  100
+                },
     "2026-11":  {
                     "clientesSac":  4812,
                     "repartos":  275,
