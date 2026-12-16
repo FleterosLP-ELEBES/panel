@@ -1,60 +1,55 @@
 {
     "2026-12":  {
-                    "clientesSac":  2787,
-                    "repartos":  148,
+                    "clientesSac":  2986,
+                    "repartos":  159,
                     "cierreFinal":  false,
                     "empresas":  {
                                      "elebes":  {
-                                                    "rechazadas":  350,
-                                                    "ef":  88.3,
+                                                    "rechazadas":  370,
+                                                    "ef":  88.6,
                                                     "nombre":  "Elebes S.A.",
-                                                    "boletas":  2992
+                                                    "boletas":  3258
                                                 },
                                      "lagopuelo":  {
-                                                       "rechazadas":  359,
+                                                       "rechazadas":  382,
                                                        "ef":  87.9,
                                                        "nombre":  "Lago Puelo S.A.",
-                                                       "boletas":  2968
+                                                       "boletas":  3152
                                                    }
                                  },
-                    "plataRech":  39686409,
-                    "boletasSac":  5960,
-                    "entregadas":  5598,
+                    "plataRech":  41341989,
+                    "boletasSac":  6410,
+                    "entregadas":  6022,
                     "ranking":  [
                                     {
-                                        "nombre":  "Leo Semi",
-                                        "repartos":  1,
-                                        "ef":  100
-                                    },
-                                    {
                                         "nombre":  "Juan Escoto",
-                                        "repartos":  13,
-                                        "ef":  96.7
-                                    },
-                                    {
-                                        "nombre":  "Miguel Angel Pallini",
-                                        "repartos":  12,
-                                        "ef":  93.3
+                                        "repartos":  14,
+                                        "ef":  96.9
                                     },
                                     {
                                         "nombre":  "Emiliano Juan Amarilla",
-                                        "repartos":  10,
-                                        "ef":  92.7
+                                        "repartos":  11,
+                                        "ef":  93.4
                                     },
                                     {
-                                        "nombre":  "Ivan Montoya",
-                                        "repartos":  9,
-                                        "ef":  91
+                                        "nombre":  "Miguel Angel Pallini",
+                                        "repartos":  13,
+                                        "ef":  93.3
                                     },
                                     {
                                         "nombre":  "Nahuel Montoya",
-                                        "repartos":  9,
-                                        "ef":  90.9
+                                        "repartos":  11,
+                                        "ef":  92.1
+                                    },
+                                    {
+                                        "nombre":  "Ivan Montoya",
+                                        "repartos":  10,
+                                        "ef":  88.9
                                     },
                                     {
                                         "nombre":  "Marcos Sanchez",
-                                        "repartos":  12,
-                                        "ef":  88.1
+                                        "repartos":  13,
+                                        "ef":  88.4
                                     },
                                     {
                                         "nombre":  "Claudio Garcia",
@@ -63,41 +58,41 @@
                                     },
                                     {
                                         "nombre":  "Diego Zacarias",
-                                        "repartos":  11,
-                                        "ef":  86.9
-                                    },
-                                    {
-                                        "nombre":  "Leonardo Santa Cruz",
                                         "repartos":  12,
                                         "ef":  86.8
                                     },
                                     {
-                                        "nombre":  "Walter Janiuk",
+                                        "nombre":  "Mariano Sosa",
                                         "repartos":  11,
-                                        "ef":  85.9
+                                        "ef":  86.6
                                     },
                                     {
-                                        "nombre":  "Mariano Sosa",
-                                        "repartos":  10,
-                                        "ef":  85.8
+                                        "nombre":  "Leonardo Santa Cruz",
+                                        "repartos":  11,
+                                        "ef":  86.4
+                                    },
+                                    {
+                                        "nombre":  "Walter Janiuk",
+                                        "repartos":  12,
+                                        "ef":  86.1
                                     },
                                     {
                                         "nombre":  "Hernan Rivero",
-                                        "repartos":  12,
-                                        "ef":  84.3
+                                        "repartos":  14,
+                                        "ef":  84
                                     },
                                     {
                                         "nombre":  "Simon Olivera",
-                                        "repartos":  12,
-                                        "ef":  81.1
+                                        "repartos":  13,
+                                        "ef":  82
                                     }
                                 ],
-                    "boletas":  6313,
-                    "clientesEnt":  2551,
-                    "boletasRech":  553,
-                    "fleteros":  14,
-                    "actualizado":  "2026-12-15",
-                    "efGeneral":  88.7
+                    "boletas":  6781,
+                    "clientesEnt":  2736,
+                    "boletasRech":  588,
+                    "fleteros":  13,
+                    "actualizado":  "2026-12-16",
+                    "efGeneral":  88.8
                 },
     "2026-11":  {
                     "clientesSac":  4759,
