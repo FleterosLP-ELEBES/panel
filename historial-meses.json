@@ -1,24 +1,24 @@
 {
     "2026-12":  {
-                    "clientesSac":  4656,
+                    "clientesSac":  4731,
                     "repartos":  242,
                     "cierreFinal":  false,
                     "empresas":  {
                                      "elebes":  {
                                                     "rechazadas":  550,
-                                                    "ef":  89.3,
+                                                    "ef":  89.5,
                                                     "nombre":  "Elebes S.A.",
-                                                    "boletas":  5119
+                                                    "boletas":  5256
                                                 },
                                      "lagopuelo":  {
                                                        "rechazadas":  610,
-                                                       "ef":  87.7,
+                                                       "ef":  87.9,
                                                        "nombre":  "Lago Puelo S.A.",
-                                                       "boletas":  4969
+                                                       "boletas":  5035
                                                    }
                                  },
                     "plataRech":  61221012,
-                    "boletasSac":  10088,
+                    "boletasSac":  10291,
                     "entregadas":  9486,
                     "ranking":  [
                                     {
@@ -93,10 +93,10 @@
                                     }
                                 ],
                     "boletas":  10659,
-                    "clientesEnt":  4302,
+                    "clientesEnt":  4377,
                     "boletasRech":  880,
                     "fleteros":  14,
-                    "actualizado":  "2026-12-23",
+                    "actualizado":  "2026-12-24",
                     "efGeneral":  89
                 },
     "2026-11":  {
