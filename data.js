@@ -1,5 +1,5 @@
 /* GENERADO AUTOMATICAMENTE por robot-nube.ps1 (API Gescom, GitHub Actions) - NO EDITAR A MANO
-   Ultima actualizacion: 2026-12-24 14:11 */
+   Ultima actualizacion: 2026-12-25 14:12 */
 window.__LPE_DATA__ = { registros: [
  {"fecha":"2026-12-01","fletero":"Claudio Garcia","repartos":2,"boletas":71,"entregadas":55,"itemsRech":1422}
 ,{"fecha":"2026-12-01","fletero":"Diego Zacarias","repartos":1,"boletas":60,"entregadas":56,"itemsRech":83}
