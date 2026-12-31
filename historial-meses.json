@@ -1,24 +1,24 @@
 {
     "2026-12":  {
-                    "clientesSac":  5408,
+                    "clientesSac":  5469,
                     "repartos":  285,
                     "cierreFinal":  false,
                     "empresas":  {
                                      "elebes":  {
                                                     "rechazadas":  661,
-                                                    "ef":  88.9,
+                                                    "ef":  89.1,
                                                     "nombre":  "Elebes S.A.",
-                                                    "boletas":  5945
+                                                    "boletas":  6077
                                                 },
                                      "lagopuelo":  {
                                                        "rechazadas":  705,
                                                        "ef":  87.8,
                                                        "nombre":  "Lago Puelo S.A.",
-                                                       "boletas":  5766
+                                                       "boletas":  5795
                                                    }
                                  },
                     "plataRech":  75438443,
-                    "boletasSac":  11711,
+                    "boletasSac":  11872,
                     "entregadas":  10989,
                     "ranking":  [
                                     {
@@ -93,10 +93,10 @@
                                     }
                                 ],
                     "boletas":  12369,
-                    "clientesEnt":  4980,
+                    "clientesEnt":  5041,
                     "boletasRech":  1044,
                     "fleteros":  14,
-                    "actualizado":  "2026-12-30",
+                    "actualizado":  "2026-12-31",
                     "efGeneral":  88.8
                 },
     "2026-11":  {
